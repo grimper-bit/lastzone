@@ -1,2 +1,2 @@
-# sauke-arena
-SAUKE ARENA — 3D Multiplayer Shooting Game
+# lastzone
+LASTZONE — 3D Multiplayer Arena Game
